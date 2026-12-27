@@ -2,6 +2,7 @@
 
 A small neural network written in NumPy, without ML libraries, with 1 hidden layer and 32 hidden neurons, trained using 150 100x100 pixel images, to classify galaxies by shape; Elliptical, Irregular, Lenticular, or Spiral. Currently has a ~55% accuracy on 49 test images, where random guessing would give about 25%.
 
+ ## Examples of wrongly classified galaxies
 <table>
   <tr>
     <td align="center">
