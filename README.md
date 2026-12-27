@@ -5,16 +5,16 @@ A small neural network written in NumPy, without ML libraries, with 1 hidden lay
 <table>
   <tr>
     <td align="center">
-      <img src="images/Figure_1.png" width="400"><br>
-      <em>Example of wrongly classified galaxy</em>
-    </td>
-    <td align="center">
-      <img src="images/Figure_2.png" width="400"><br>
-      <em>Example of wrongly classified galaxy</em>
-    </td>
-    <td align="center">
       <img src="images/Figure_3.png" width="400"><br>
-      <em>Example of wrongly classified galaxy</em>
+      <em>Guessed elliptical, actual lenticular</em>
+    </td>
+    <td align="center">
+      <img src="images/Figure_7.png" width="400"><br>
+      <em>Guessed lenticular, actual spiral</em>
+    </td>
+    <td align="center">
+      <img src="images/Figure_5.png" width="400"><br>
+      <em>Guessed elliptical, actual irregular</em>
     </td>
   </tr>
 </table>
