@@ -6,9 +6,6 @@ from astropy.utils.data import conf
 conf.remote_timeout = 60
 from galaxies import galaxies
 from pathlib import Path
-from astropy.io import fits
-import pandas as pd
-import numpy as np
 
 rows = []
 for path in sorted(Path("galaxy_data").glob("*/*.fits")):
