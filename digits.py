@@ -1,25 +1,26 @@
 import pandas as pd
-
-df = pd.read_csv("optdigits.tra", header=None)
-X_train = df.iloc[:, :-1].values  
-y_train = df.iloc[:, -1].values   
-
 import numpy as np
 import matplotlib.pyplot as plt 
 np.set_printoptions(legacy='1.25')
+
+df = pd.read_csv("optdigits.tra", header=None)
+X_train = df.iloc[:, :-1].values #all columns except the last . x training data
+y_train = df.iloc[:, -1].values #last column. y training data
+
 np.random.seed(1)
 
-X = X_train /16
+X = X_train /16 #x can go up to 16 so div by 16 to fit sigmoid
 
-y = np.eye(10)[y_train]  
+y = np.eye(10)[y_train]  #np.eye gives 10x10 identity. indexes at whatever y_train value it is. gives true or false for each digit.
 
 
 def sigmoid(z):
     return 1 / (1 + np.exp(-z))
-lr=0.001
-W1 = np.random.uniform(-1, 1, (64,32)); b1 = np.zeros(32)   # hidden layer
-W2 = np.random.uniform(-1, 1, (32, 10)); b2 = np.zeros(10)   # output
-
+lr=0.001 #learning rate
+W1 = np.random.uniform(-1, 1, (64,32)); b1 = np.zeros(32)   # hidden layer with 32 hidden neurons
+W2 = np.random.uniform(-1, 1, (32, 10)); b2 = np.zeros(10)   # output with 10 output nodes
+print(W1.size())
+print(W2.size())
 loss=[]
 for i in range(1000):
     h = sigmoid(X @ W1 + b1)
