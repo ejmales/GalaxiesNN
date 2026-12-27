@@ -1,8 +1,0 @@
-import numpy as np
-import matplotlib.pyplot as plt
-
-x=np.array([0,1,6,15,12,1,0,0,0,7,16,6,6,10,0,0,0,8,16,2,0,11,2,0,0,5,16,3,0,5,7,0,0,7,13,3,0,8,7,0,0,4,12,0,1,13,5,0,0,0,14,9,15,9,0,0,0,0,6,14,7,1,0,0,0])
-X=x[0:64]
-plt.figure()
-plt.imshow(X.reshape(8,8),cmap='gray')
-plt.show()

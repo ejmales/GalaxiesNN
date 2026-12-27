@@ -12,7 +12,7 @@ np.random.seed(1)
 X = X_train /16 #x can go up to 16 so div by 16 to fit sigmoid
 print(X.shape)
 y = np.eye(10)[y_train]  #np.eye gives 10x10 identity. indexes at whatever y_train value it is. gives true or false for each digit.
-
+print(y.shape)
 
 def sigmoid(z):
     return 1 / (1 + np.exp(-z)) #elementwise
