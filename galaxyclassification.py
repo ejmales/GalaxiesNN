@@ -2,38 +2,9 @@ import numpy as np
 import matplotlib.pyplot as plt
 import pandas as pd
 from astropy.io import fits
-from astroquery.skyview import SkyView
-import astropy.units as u
 from astropy.utils.data import conf
 conf.remote_timeout = 60
 from galaxies import galaxies
-from pathlib import Path
-from astropy.coordinates import SkyCoord
-import time
-
-for label, objects in galaxies.items():
-    folder = Path("galaxy_data") / label
-    folder.mkdir(parents=True, exist_ok=True)
-    
-    for name, coords in objects.items():
-        path = folder / f"{name}.fits"
-        if path.exists():
-            continue                   
-        for survey in ["DSS2 Red", "DSS1 Red", "DSS"]:
-            try:
-                position = SkyCoord(coords, frame="icrs")
-                images = SkyView.get_images(position=position, survey=[survey],
-                                radius=5 * u.arcmin, pixels=100)
-                if images:
-                    images[0].writeto(path)
-                    print("saved", path, "from", survey)
-                    break
-                else:
-                    print("no image for", name)
-            except Exception as e:
-                print("failed", name, e)
-
-        time.sleep(1) 
 from pathlib import Path
 from astropy.io import fits
 import pandas as pd
@@ -60,11 +31,11 @@ x = x.reshape(len(x), -1)
 y_train=df.iloc[0:150,1]
 labels = {"elliptical": 0, "irregular": 1, "lenticular": 2, "spiral": 3}
 y = np.eye(4)[(y_train.map(labels).to_numpy())]
-x_test=df.iloc[150:198, 3]
+x_test=df.iloc[150:199, 3]
 x_test=(np.stack(x_test.to_numpy()).astype(np.float32))
 x_t = x_test.reshape(len(x_test), -1) / xmax
 
-y_test=df.iloc[150:198,1]
+y_test=df.iloc[150:199,1]
 np.random.seed(1)
 test_nums = y_test.map(labels).to_numpy()
 def sigmoid(z):
