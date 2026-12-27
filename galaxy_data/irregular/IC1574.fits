@@ -1,0 +1,942 @@
+SIMPLE  =                    T / Written by SkyView Sun Dec 27 16:21:57 EST 2026BITPIX  =                  -32 / 4 byte floating point                          NAXIS   =                    2 / Two dimensional image                          NAXIS1  =                  100 / Width of image                                 NAXIS2  =                  100 / Height of image                                CRVAL1  =              10.7658 / Reference longitude                            CRVAL2  =             -22.2467 / Reference latitude                             RADESYS = 'FK5     '           / Coordinate system                              EQUINOX =               2000.0 / Epoch of the equinox                           CTYPE1  = 'RA---TAN'           / Coordinates -- projection                      CTYPE2  = 'DEC--TAN'           / Coordinates -- projection                      CRPIX1  =                 50.5 / X reference pixel                              CRPIX2  =                 50.5 / Y reference pixel                              CDELT1  = -0.0016666666666666666 / X scale                                      CDELT2  = 0.0016666666666666666 / Y scale                                       COMMENT                                                                         COMMENT SkyView Survey metadata                                                 COMMENT                                                                         COMMENT info:        query coordinates guaranteed to return data for this surv  COMMENT          ey                                                             COMMENT ra:          0                                                          COMMENT dec:         0                                                          COMMENT radius:      1                                                          COMMENT Provenance:  Data taken by ROE, AAO, and CalTech, Compression           COMMENT                      and distribution by Space Telescope Science Inst   COMMENT          itute.                                                         COMMENT Copyright:   There are multiple copyright holders depending         up  COMMENT          on the source plate or plates.          See full copyright     COMMENT                 notices The coverage link below describes the           COMMENT           coverage for each element of the surveys when the original    COMMENT          plate used is         not included in the SkyView files..      COMMENT Regime:      Optical                                                    COMMENT NSurvey:     1                                                          COMMENT Frequency:   445 THz                                                    COMMENT Bandpass:    422-564 THz                                                COMMENT Coverage:    All-sky, but some data not yet be processed.               COMMENT PixelScale:  1"                                                         COMMENT PixelUnits:  Pixel values are given as scaled densities                 COMMENT Resolution:  Depends on plate. Typically 3".                            COMMENT Coordinates: Equatorial                                                 COMMENT Projection:  Schmidt                                                    COMMENT Equinox:     2000                                                       COMMENT Epoch:       1984-1999                                                  COMMENT Reference:   Some information on the DSS2 is given in           McLean  COMMENT          , 2000, The Second Generation Guide Star Catalog.              COMMENT           Characteristics of the DSS surveys are summarized in          COMMENT              this document.                                             COMMENT                                                                         COMMENT Survey specific cards                                                   COMMENT                                                                         SURVEY  = 'DSS2RED '                                                            HISTORY                                                                         HISTORY Settings used in processing:                                            HISTORY                                                                         HISTORY cache = /data/cache/surveys/                                            HISTORY catalogids = on                                                         HISTORY coordinates = J2000.0                                                   HISTORY deedger = skyview.process.Deedger                                       HISTORY descriptionxslt = cgifiles/description.xsl                              HISTORY dft_cache = ./skycache/                                                 HISTORY dummy                                                                   HISTORY equinox = 2000                                                          HISTORY fileprefix = https://skyview.gsfc.nasa.gov/surveys/dss2/                HISTORY finalpostprocessor = skyview.ij.IJProcessor,skyview.data.BoxSmoother,skyHISTORY float = on                                                              HISTORY footertemplate = cgifiles/skyfooter.html                                HISTORY gallerydir = /userimages                                                HISTORY galleryxslt = cgifiles/gallerymultipage.xsl                             HISTORY gridlabels                                                              HISTORY headertemplate = cgifiles/skyheader.html                                HISTORY htmlwriter = skyview.request.HTMLWriter                                 HISTORY imagefactory = skyview.survey.DSSImageFactory                           HISTORY imagesize = 6                                                           HISTORY imscale = 0.16666666666666666                                           HISTORY localurl = https://skyview.gsfc.nasa.gov/surveys,/skyview/htdocs/surveysHISTORY lut = colortables/b-w-linear.bin                                        HISTORY lutcbarpath = ../images/colorbars/                                      HISTORY mosaicker = skyview.process.Mosaicker                                   HISTORY name = 2nd Digitized Sky Survey (Red)                                   HISTORY noexit =                                                                HISTORY nullimagedir = ../images/nodata                                         HISTORY output = ../../tempspace/fits/skv875738140450                           HISTORY outputroot = ../../tempspace/fits                                       HISTORY pixels = 100                                                            HISTORY position = 10.7658 -22.2467                                             HISTORY postprocessor = skyview.ij.IJProcessor,skyview.request.HTMLWriter       HISTORY projection = Tan                                                        HISTORY quicklook = jpeg                                                        HISTORY reqxpos = 10.7658                                                       HISTORY reqypos = -22.2467                                                      HISTORY resolver = SIMBAD-NED                                                   HISTORY rgbtemplate = cgifiles/skyrgb.html                                      HISTORY rgbwriter = skyview.request.RGBWriter                                   HISTORY sampler = Default                                                       HISTORY savebysurvey                                                            HISTORY scale = 0.0002777777                                                    HISTORY scaling = Log Sqrt Linear HistEq LogLog                                 HISTORY settingsupdaters = BatchCompatibility,SettingsFixer,skyview.request.ToasHISTORY shortname = DSS2R, DSS2 Red                                             HISTORY sia_header = ./sia.header                                               HISTORY siabase = https://skyview.gsfc.nasa.gov/cgi-bin/images?                 HISTORY siaimagetimeout = 300000                                                HISTORY size = 0.16666666666666666,0.16666666666666666                          HISTORY survey = DSS2 Red                                                       HISTORY surveyfinder = skyview.survey.XMLSurveyFinder                           HISTORY surveymanifest = surveys/survey.manifest                                HISTORY surveyregimes = Radio,Millimeter,Infrared,Optical,Ultraviolet,X-ray,GammHISTORY surveysheader = cgifiles/survey.header                                  HISTORY surveytemplate = cgifiles/skysurvey.html                                HISTORY url.heasarcbase = https://heasarc.gsfc.nasa.gov/xamin/vo/cone?showoffsetHISTORY url.ned = http://nedwww.ipac.caltech.edu/cgi-bin/nph-NEDobjsearch?searchHISTORY url.simbad = http://simbad.u-strasbg.fr/simbad-conesearch.pl?           HISTORY url.vizierbase = http://vizier.u-strasbg.fr/viz-bin/votable/-dtd/-A?-outHISTORY urllocalhelp = https://skyview.gsfc.nasa.gov/help/help.html             HISTORY usedsswcs                                                               HISTORY version = 3.5.7                                                         HISTORY webrootpath = /skyview/htdocs                                           HISTORY xmlurlprefix = https://skyview.gsfc.nasa.gov/current/jar/               HISTORY                                                                         HISTORY Map generated at: Sun Dec 27 16:21:57 EST 2026                          HISTORY                                                                         HISTORY Resampler used: NNSampler                                               HISTORY                                                                         HISTORY                                                                         HISTORY Image mosaicking usingskyview.process.Mosaicker                         HISTORY                                                                         HISTORY  Used image:https://skyview.gsfc.nasa.gov/surveys/dss2/xs/xs474         HISTORY       Pixels:7045                                                       HISTORY  Used image:https://skyview.gsfc.nasa.gov/surveys/dss2/xs/xs540         HISTORY       Pixels:2955                                                       HISTORY                                                                         HISTORY                                                                         HISTORY Edge adjustments applied (skyview.geometry.DeedgerList                  HISTORY                                                                         HISTORY     Image xs540 offset by 4989.0                                        HISTORY                                                                         END                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             Fh F@ Fø F	¬ F
+ü F d F	¬ FD FÈ F¼ F¼ Fø F	8 F” F
+ü FÀ FÀ FH FÀ Fh F
+Ô Fx Fx Fˆ F  F< F	ð F
+Ô FD Fì F( FÜ F
+d F  F˜ FÄ F° F  FD F, F´ F  Fü F F F
+T FÌ F¨ F
+Ä Fˆ Fì FÌ F F° FÜ Fô F| FL F
+Ä FL Fˆ F´ F˜ F  F Fô F  F	d F° F F	, Fh F	, F	, FÌ F¼ F
+d FD F
+d F( F¼ F F´ F´ FL F F F	¬ FP FÈ F F1, F8 F¨ F	ä F  F  F	È FŒ F Fh F Fä F
+¨ F4 F4 FÄ FL Fˆ Fˆ Fˆ Fx Fì F8 Fp F4 F4 FX FX Fh F˜ F, F´ F Fì F  F
+d F  Ft F  F  Fì F( Fì Fì F( F° F  FT Fx F´ F´ Fü F F
+T FÜ F€ F0 F
+Ä F
+Ä Fü F Fd Fd FÜ Fl Fl F
+Ä F	  F	  F
+Ä F< F0 F\ F Fô F° F° Fì F” Fh F
+ð F¤ Fh Fø Fø FÜ F	€ F
+d Fì FÌ F	€ Fh F	ð Eüð F@ F
+Œ Fè F` F
+Œ FÈ F
+T F( F	ä F0 Fl FŒ F
+¨ F0 F F F	È F  F¸ F$ F
+p FL Fx F
+  FL F	  F
+Ä FÀ Fü Fp F	¬ F4 FÐ F
+ FH F˜ F´ F´ F F
+d F( F( F
+d FÜ Fì FÜ F( F
+d F Fì F
+d F˜ FÄ Fh F\ F˜ F	 F4 FT F
+  F
+  Fˆ Fl F0 F
+¨ F FŒ FŒ Fô F  F” FÐ Ft F
+  FL Fx F, F´ Fü Fü Fü FÐ F„ F” F F4 F
+€ F” FH FH F” FÐ FÌ F$ F` Fø F4 F	œ Fp F
+€ F  Fl Fð F
+T FD F  F
+Ä F	  F	  F
+Ä F< F¸ F	È FØ F F° FØ F F Fø F Fx FÔ FL F´ Fl F\ Fü F F4 Fè F$ F¤ F¤ FÀ F
+Ô F	ð Fà F( F F
+d Fì F¼ F  F	€ F¼ Fø F F  Ft FD FL F	 F, F¤ F, F	ð F
+p F4 F, F´ F, F¸ FP FŒ Fô F  F  Fä F	È F Fð F” FÐ FX F” FÄ FL F	d FÜ F  FÜ F	d Fì FD F` F` Fh Fh F” FÐ F„ Fè F F È Fp F F F FT F	  Fð Fx F Fü Fì F  F F  F¨ F0 FU´ F FŒ FØ Fl F FP FP F
+p F¬ F
+à Fh F¤ Fl F	ä Fl F	ä F	  F
+ F F” F4 F Ø Fè Fˆ F\ F < Fø F4 F	 FL FL F¼ F  F° FD F¼ F	€ FD F4 F˜ F\ F\ FÌ F( F F F4 FÄ F
+  F
+  Fä Fl Fl FÀ Fà FÐ Fl F Fð Fh F	X Fø F€ FÌ F	 Fh F F\ F˜ FÐ F( F( F F	œ F¼ FÌ F F¼ FD Fè F< F	, Fh Fp F¼ F¼ F¼ Fø FL F´ FL F F„ F„ F¨ Fˆ F	ä F@ Fl FŒ F	È FØ F@ F\ Fô F
+¨ F
+¨ Fd F¼ F” Fð Fˆ F F	ä F0 FÔ F	ä Fà FX FX F F¸ F4 Fx Fx F	ð F FÌ Eüð F	 F	 FD F  F  F¼ Fø FÌ F t F¼ F¨ F\ F	 F F
+d F  F F¼ FÄ FL F´ F
+¨ F
+¨ F  Ft F Fà Fô F F	X F” Fà F¬ F	 F FX FÐ F	Ô F F  F F( F( Fø FØ FØ F
+€ F
+€ F
+€ F
+€ F	œ F¤ F´ F´ Fp FÌ F
+ð F
+ð F
+ Fì F FÌ F¨ Fˆ F
+Ä F  F0 Fì F8 FÀ F Fl F
+¨ Fü F
+¨ FÔ F0 Fä F	 F4 F” FÐ F< F F˜ F¨ F	ä Fl Fà FX F
+ F
+Œ FÈ Fp F¤ F´ F´ F¼ F  FL F\ F´ F Fì F( F  F4 F F FD F´ Fx F\ FD F  FÜ FÌ Fø F
+à F
+à F	 F\ FŒ FØ Fü FÐ Fä Fô F Ft Fì Fà F¬ F( Fd Fh F¤ FL FL F
+¸ F° FX F
+H F` Fø F¼ F
+€ F¼ F	œ F$ F¼ F´ F
+ð F
+ð F$ F¼ F
+ð F
+ð F
+ F F8 F	t F\ F
+Ä F< F0 Fˆ FÀ F8 FÜ F  Fœ F¸ Fü Fh Ft F F¤ Fì F¤ Fä Fô F F Fp Fè Fè F4 Fl F0 Fô Fü FÀ F° FÐ Fd Fì FÐ Fü FÀ Fd F° F| F| F0 F° FX F” F Fd FD F	€ F
+d F FD F¼ F
+p Fø F4 F€ F	 F„ Ft F„ F  Fl F” Fh Fà Fl Fô F FÀ F F	X F
+¨ F  F  F	Ô F  FŒ F0 F0 F` FŒ F È Fh Fà F| F
+¸ FL F˜ F| Fô FÌ F FÐ FÐ FX F8 F Fd F F	t F8 F
+ü Fh F¤ FX F„ F F/L Ft F  FH FÀ F F, F F „ F\ F
+¨ Fl Fø FØ FØ F4 F	¬ F  F¨ F< F
+T F F F  F° F° FÀ F„ Fì F
+( F8 F$ Fp FP F„ Fì F Ft Fd FD FÌ FT F  F F4 FT F  F¼ Fè F¬ Fì FÀ F
+8 F  F FÐ Fà F° FP F	È F\ F
+8 F° F
+8 F  F| F\ F	Ô Fl F¨ Fl F
+¸ Fè F` F4 F
+ð FX F
+¸ F0 Fl F\ F@ F| Fp FD FÐ FH FH F	t F( FÌ F FÀ Fì F Fà F
+ FX F FH Fü F° F\ FH Fl Fä F¸ F FP F¸ F F  FD FP F| F	¬ Fp F  Fl FL FÌ F F F
+( Fd FÜ F8 F	H F  F  FÐ Fè F
+œ F$ F„ Fd F
+( FÜ Ft F¼ FD F¼ F( F	€ F F  FT F¬ F
+p F¬ F
+8 Fü FÀ Fl FØ Fà F F° FŒ FP Fô Ft F
+8 Fü Fä F	È FL F  F Fô Fô Fô Fè F
+€ F
+€ Fh F
+ð F˜ F	Ô F F˜ F Fl FØ FD F
+ F„ FÐ F	t FÀ Fü F F° F8 F° FÐ FÐ FX FÐ Fà Fà F” F  F„ F¸ F0 Fl F	È F	È FŒ F F  F€ FP FÈ F
+ F
+ Fˆ Fˆ Fô F
+Ä F
+Ä Fˆ F F F FØ Fô F	¸ F	¸ F F	¸ F` F F0 F	¸ FØ F
+œ F` F\ F  F´ F( F F F\ Fh Fx FL F
+à Fà Ft F
+8 FŒ F	È F” Fà F F	È F F	È FØ Fô F  F0 F F8 F
+H FÜ F˜ F| FÈ FX FH F„ FX Fà F
+¸ F
+¸ Fô F  F| F Fh FH F
+ F„ F¤ F	t F F FL F0 F	ä F4 FP F¤ FÐ F
+ FÀ Ft Fì Fà F	X F0 FØ F F
+¨ FØ FØ FŒ F F
+Œ F FÈ FX FÐ F¨ Fô FL F< F
+Ä F
+Ä FØ Fô F| FŒ F` F	¸ FÈ F| FP FP FP FØ Fè F| F F` F  F‘Æ F< Fø FÜ FD FX Fð F
+à F
+à F Ft F” F¤ F@ F  Ft Ft FÐ FØ FŒ F0 FP F| F	È FP F Fì FÜ F” F  F	Ô F\ F	, F
+ F„ FX FÀ F
+¸ F
+¸ F0 F@ Fl F@ F” FÐ FÀ F” F
+ð F„ F  F F
+Ä Fˆ Fx F F
+Œ F
+ü F FX F¤ F FÐ F¤ F
+ FÐ F´ Fx Fì F F\ F	Ô F¨ FØ FÌ Fø F
+ð F
+ð F$ F$ FŒ F” FH FÀ F  Fˆ FÔ F	ä F	ä Fð F” FÀ F¤ F
+ü F° F
+¨ Fl FÀ FÀ F
+8 Ft F„ F( F| FŒ FŒ FL FX Fh F¤ FÄ FÐ Fü Ft FÐ Ft F
+ FX F¤ Fp FP F
+¨ F@ F F F FP Ft F( FÀ F F F\ F¤ FH F
+ FX F„ F Fô F
+¸ F@ F@ Fä F” F
+ FX F” F
+ð F( F FÌ F	  F
+Ä Fx FP FP F
+ü F„ FX F¤ F” F” FÐ F
+ FÐ F< F	, FÜ F Fä F  Fô F$ F Fø Fx F  F$ F F$ FÐ FÐ FH F0 Fˆ F˜ Fl F F” F¤ FÀ F¤ Ft F F| F@ Fü Ft F
+8 F( Fd Fü FP FP F| FÄ F
+à FX F	 Fˆ F¤ F
+8 Eÿ@ F” F° F” F¤ F
+ F	¬ F4 F FX F
+ü F
+ü FP FP F
+à F
+à F, F
+p FT F Fx Fð F¤ F
+à F
+  FÜ F
+T F F F F Fp F€ F
+Œ F@ Fè FÜ F
+( Ft Fè F` F$ F˜ Fh F	 F  F˜ F° Fø F¼ F  F¤ F” F  Fh F„ FT F| F| F\ F	œ Fè F	œ Fà FÐ Fø F FØ Fà F
+ FH F	  F< FL FÔ F˜ F
+ü FÀ F
+ü F” Ft FÀ Fä F| Fü F
+8 Ft FÀ Fì Fì F0 FØ FŒ Fˆ F F˜ F F, Fü Fü FÀ Ft F¤ FÀ F
+ü F
+ F3( FØ F4 F
+ F	8 FÀ Fè F
+Œ FÄ Fˆ FL FT F	 F	 Fˆ F¤ FÄ FL F¤ F F  FD F  F  FÜ FÈ F` F@ F Fp F„ F  FÜ FØ FØ Fp F´ F< F	ð Fà F	 Fì FT F( F˜ Fh F F$ F	œ F
+H F	d Fô F@ F˜ Fh F< Fh Fd F` F	, F´ FH F4 FD FÌ F	  F´ F´ F< F0 Ft F° FX Fp F
+Œ F
+Œ Fä FŒ F” F¤ Fh F	È F| Fô F Fä F
+¨ F H FX FX F
+à F
+à F¤ F5| F	X F FŒ FÀ F
+ü F° F=P F
+ F” F4 FÈ F Fà Ft F
+  FÄ Fˆ F	 Fˆ Fˆ F, F
+à F4 Fè F¼ F° F„ Fd F  FÔ FL F„ FX F
+ F, F FÐ F” FX F” Fà FX F( FT F	ð F	ð F
+Ô FÜ FD Fø Fì F	, F	œ F$ F` F„ F
+H F| F@ Fˆ FX F„ F„ F` F FÄ Fh F” F F` F` F	ä FÔ F
+Ä F	  F  F° F
+ü FX F| FP F F	È Fô F° Fì F
+8 F` FŒ FŒ F` F  F˜ FX FX F	 F, FX Fð F	X F F F@ F( F	8 F„ FÐ Fà Fð F$ FÈ FÈ FX F
+ü FÄ F< FL Fh FÄ Fˆ F” F, Fø F¬ F
+p Fü F8 F
+T F0 F	  Fx FH Fh Fð FX F° F	H FX FÐ F F F( Fì F¼ F¤ F  Fˆ F F F  F( Fh FØ F$ F„ F” FÀ F@ F| F  F” F FH F` F	œ F	, F   FH FP F$ F F¨ F F	  FÔ F¸ F
+ü F„ FX F
+Œ FÈ F
+Œ F F\ F( FÀ F° FP F¸ F F	È F
+¨ F  F	 F´ FL Fx F F¤ F” Fh FP F| F° F
+ü F( F¤ Fh FÀ Fè F
+Œ FØ FÀ F¤ F
+  Fˆ F
+  Fˆ Fh F¤ F
+  F
+à F F	 F	 F F
+T F
+T FL F	  F
+Ä F
+ F	8 FÀ F
+ü FÀ Fd Fì Fd F
+( F  F FÌ Fì F  F´ F˜ F¼ F¼ F¼ FÜ F F@ Fä FÐ F
+ F” F	, Fh Fà F F˜ Fˆ F˜ F\ F< F
+ð Fx FD F F F F8 F° F F F  F˜ FÔ F¨ F@ F	ä Ft F¤ Fl Fä FŒ Fh Fh FÐ F
+¨ Fl F
+¨ Ft F” F( Fü FÀ Fè FÌ F	 F  F Fø Fè F¸ F@ FÈ F4 F F€ Fp F
+ Ft Fü F„ F
+8 Fl Fœ F F Fä F F¸ Fô F F
+Œ Fp FÀ FÀ FÀ F  F F€ F
+T F	t F¼ FÜ FÜ Ft F  F8 F( F
+d F  F( F( Fì Fì Ft F„ Fì Fl F	Ô FÐ F
+ F
+ F” F„ FX F˜ Fl F F˜ F  F„ Fü F
+ Fø F F
+€ F F F FÀ F	t F< F
+Ä F˜ F
+Ä Fx F	  F	X F” FP F F	È F F¤ Eý€ F	È F˜ Fä Ft F
+8 Fà Fà F	X F Fè F
+p F( F€ F	¬ Fø F$ FÈ Fp F$ FÈ Fp F4 F„ F„ Fà FÐ Fh F0 FŒ F Fl F@ F
+¨ Fä FP FØ FÈ F` Ft F	8 F
+ü F( F F8 FÀ F F¼ FT F¼ FÌ F( Fì FÜ F° F( F
+d F° Fì Fì FÜ F FX F Fì FÌ F
+€ F` F$ F€ F¼ Fì Fì Eý˜ F F FØ F	œ F¼ F F¼ FD F\ Fx F
+Ä F¨ Fô F
+T FD F
+T F
+Ä F	  F	  FÐ F FŒ F	È FP F¤ F” F¤ FP Fô Fô Ft F° F	X F	X F” Fì F4 F
+p F F¼ Fp F	¬ Fè FØ Fp F	¬ F
+Œ F` Fp Ft FÀ F” Fà F F  F F	È Fl F	È Fä FÔ F F
+Œ FP F¼ F„ F„ FÐ F
+T FÌ F	t FÀ FÌ F	€ Fø F4 F	€ Fì F4 FT Ft FÌ FD FD F F	H F F	H F
+H F F	d F F F` Fè F$ FD Fì F  F° Fä F\ F` F¬ Fø FØ F
+€ F F\ Fx FL FÔ F¨ FÜ F F F
+Ä F< F F
+8 F F  F
+¨ F0 F
+¨ F0 Fä F
+¨ FP FP F FÀ F F@ Fä F	 F	 F, FÌ F  FÈ FØ F$ Fp F
+Œ F¸ F
+Œ F	¬ F¼ FP Fp F„ Fì F¤ FP F	È F FÐ Fü F F Ft F¤ F F
+ FÐ F
+ FX Fx F\ F( F   Fd F
+d F F F( F
+d F FT F F´ F´ F˜ Fd Fü F„ F	¸ F FT FT FD FD F F` F` EÿÐ F F° F( F˜ F˜ F4 FD F4 Fø F¬ F¼ F  F  F´ F	  F\ FÌ F
+T F° F¸ F< Fx F F Fl F0 Fô FÔ F ô F	È F FŒ F@ FÀ FÀ FP F	È F\ F	 F” F	 F€ F¼ F	¬ F	¬ F` Fè F FP FT F Fè F4 F¼ Fà F F
+8 F¸ F  Fä F” F° F F¤ Fü F	8 F° F„ Ft FÀ Ft Eû F	  F FÜ F„ FÌ Fì FÜ F  FT FÌ F4 F
+d FÄ Fx Fx Fd F„ F Fô F
+œ F FÐ FD F¼ FÜ Fl F\ F, FÐ F„ FÐ Fl F F( Ft FT Fì F„ Fü F	 F	 Fˆ FÄ F	 FP FØ F	È F° F	X F F	8 F
+ü F¤ F¤ Eÿ Fˆ Fl Fô F	ä F	  Fx F$ F€ Fx Fx FÄ F„ FÀ F
+8 Fä F F< F
+  F´ Fè FT FÜ FSD FÄ F” FT FÌ F	ä F0 F	  F8 F F Fl F¨ F
+T FÜ FÌ F
+à F
+à FH F
+ü F
+ü F d F	ä EüÐ F F F° F F
+d F FÜ F F¼ FD F
+d Fˆ F< F, F  FÐ F„ F@ F@ FÀ Fd F F° F3à F< F, F	 F( FÀ F
+H F	Ô F
+¸ F
+H FÐ FÜ F  F F
+H F” F
+à FÄ FL F¤ FSð F\Ä FP Fì F	X F Ft F„ F
+ Fà F” FL Fl F	ä F\ Fx F	  Fø F	 F
+  F˜ F< F„ F*  Fü Fl F@ F
+  Fˆ F F F	 FÜ F, F´ F
+à FD F	 FÔ F\ Fx F„ FD F  F	ä F¨ F  F  F Fh FÄ F
+  F F8 F  F” F	X F@ F` F	È F˜ F´ F  FD Fì FD F FD F, F	ð F˜ FD F¬ FP F
+ F	¸ Fü FÜ FÌ FD FÌ Fx F´ F˜ Fì F F
+H FL Fl F” F
+H FÀ Fì Fì F8 F
+  F
+à Fð F
+  F	 F	È FØ FŒ F	X F´ F¤ F¤ F
+ F¤ F, Fà F˜ F  Fl Fô F	ä FÞ F4 F	 F	 F, F F„ F Fü F  F@ FÄ F< F¤ F$ FT F F F
+à F” F$ F F
+Ä Fˆ F  F8 F	t F	t F< F< FÜ F( F FX F
+à F Fd FT F	 Fh F F0 Fô Fô FL F  Fx FÜ FÌ F  FT F	€ Fˆ F˜ Fh F	œ FØ F` F
+ F° Ft Fì FÜ F
+d FÌ F´ F< F˜ F\ FL F	Ô FÐ F
+H F˜ F\ F\ F F( F	d F4 Fø FT F F	 F˜ F  Eþ` F
+8 Ft F„ F	8 F„ FÈ FP F` Fì Fd Fì F
+T F  F# F4 Fø F< FÄ F
+à F Fl F\ Fü Fh F FÜ FÌ Fø F4 F4 FT Fø Fè F
+p Fè F FÜ F€ F
+T F F  F
+T F	t Fü F8 F° FT F FÜ FD F F F
+¨ F0 F” F” Ft F, F¨ F  F	€ FÀ Ft F F( FÄ Fh F, FÐ F´ F´ F$ F  F  FÀ F( FÜ FD F¨ FL Fx F FL Fl F	d F„ F  Fä F| FÐ FÐ F
+H F FÌ F¬ Fœ FÜ F@ Fl FP F” Fü Ft Ft F	8 FÈ FØ F	¬ F8 F	t F8 F8 F F FT FÌ F¤ Fh F< FŒ F FŒ F
+8 F„ F€ F$ F¼ F¼ Fè F¬ Eÿ° F4 F
+p F
+p F	 F
+T F F  F F Eûð F F8 F	t Fì F„ FT FT FT FT Fì FÌ Fô F
+¨ F	X F FÀ F¤ F	 F\ F	€ FÜ F( F° Ft F, Fh F, F¤ Fh Fx F	œ FÐ F F| F” F
+d FD F\ F	 F	ð F	Ô F	Ô F  Fì F„ F  FL F
+¸ F
+H F8 F„ FÌ FÜ F
+p Fø F	 F
+¨ F
+¨ FŒ Fh F° F( F F	8 F F@ F	¬ Fd Fü Fü F„ F FT F( F FX FX F< Fœ F F@ FÀ F° F4 F¬ Fè Fè F¼ F
+p Fø Fè Fø F
+p FD F„ Fü FD FÜ F° F8 Fü F( Fü F8 F Fè F4 Fè FÌ F` F¼ Fä F	È Fd F( F F, F  F˜ Fì F  F  F F° F  F
+Ô F
+Ô F´ Fà Fx F FÐ Fô Fô Fh F” F
+( F FÐ F° Fh FÐ F„ Fè Fè F:d FP Fˆ Fl F¨ F  FT F ¼ F4 Fø F  F FT FÌ F
+p FD FÌ Ft F
+ü FÀ F„ Fh Fà Fð Fð F	¬ F FÐ F	X F° F( F
+8 F, Fä F| FP F
+¨ F0 F, FÐ F FÄ F
+à F	 FL F´ Fx Fˆ Fˆ Fp F$ F$ FÐ F” Fh F@ F$ F F° F
+ü Fd F FD Fˆ F	 Fð F
+  FÐ F FL F FØ F| F	¸ Fd F
+( FŒ F FØ FÐ FÐ FÐ F@ F˜ F	Ô FÐ F
+( F
+œ F` F	H F F
+( FT F° FT F” F„ F
+ F$ F$ FÈ F@ F\ FP F\ F	Ô F¬ Fø FD F4 Fø F¬ Fè FT F
+p FÌ FÜ Fà FX F¤ F F
+ F
+ FÐ F, FÈ Fø Fì F„ F” Fà F F F0 F	È F	È F@ Fô Fx F
+à F	 F, F
+à F¤ F” FÄ F< Fˆ F< F€ F€ FP FH F° F F
+Œ Fø F
+ü F
+ü F
+ü F4 FÜ FT Fˆ F” F¤ F
+  F
+à Fˆ F´ F	 FØ Fl Fô F  F	H FØ F
+œ F FÐ F° F° Fô F˜ F F( Fô F8 F
+( FŒ Fè FP Ft FÐ F	H F	, F
+ F
+ F” Fü Fì F	d F„ F\ F¨ F| F< F¤ F F F$ F¤ F
+à F´ F
+p F
+p F¬ FP F$ Fp Fp F Ø FP Fp Fp F	8 F
+ü F¸ FŒ F
+¨ F¤ F¤ FÀ F  F  Fä F
+8 F  F
+à F	 FX F
+à Fð F
+à F, F< F
+  FÄ F´ F$ F	¬ FP F
+ F° FÀ F Fø F
+ü F	8 F
+ü F¬ FT F	 F< F	 F	 Fx F, Fx F´ F
+à F  F0 F	¸ F  FÀ F F$ F¼ F„ F8 F
+( Fô Fä Fˆ F F| Fd Fì FŒ F
+œ F¬ F
+( FÐ FÀ F´ F F FÐ FH F  F” FX Fä Fä F0 FL FX F	 F ¼ F
+p F	 F¤ Fð F¬ Fø Fø FP F	¬ Fø Fp Fø F| Fp F F F° F	È F@ F0 F#Ô F F° F  F  Fl F„ F„ Fh Fh FÄ F	 F¤ F
+à F	 F	 F
+p F
+p F¬ FÀ F
+ü F
+ü FP Fœ F@ FÐ FÐ F	¬ F	¬ Fè FT F FÌ F	 F	 F( Fh F Fˆ F FÐ F	¸ F@ Fô F	H Fd F` F FØ Fè FP F¼ F	Ô F	Ô F˜ FÀ FP Fì F° FŒ F$ F FÀ Ft Fd Fh F
+ F
+ F F´ FÜ F( FÀ F| F	Ô F\ FL F FD F	 F	 F	 FX F< F¬ F4 Eø  FØ F` F4 F	¬ F` Fø FÈ FØ Ft F„ F| FP F\ FH FÀ Ft F	È F
+¨ Fä Fü Fü Fˆ Fˆ F, Fð F
+  Fx Fè FT FÌ F
+p F
+p Ft Eý@ F	8 Fp Fp F	¬ F d F	8 FØ FP F
+Œ F FÜ F FT FT F	 FÄ F, F	 F, F< F` F` F
+œ FÐ F” Fô Fô F@ FP F$ F F  F  Fl F F„ F¸ F
+L F
+L Eÿh Fˆ F F	l F	l F€ F¼ F¼ FŒ FP FŒ Fp FP F FŒ F
+ Fœ FÈ F” Fà F	À FÄ F	ˆ F  F F¼ F	ø F˜ F¤ FT F
+Ü F	 Fü F
+¤ F Fä F| F	” FX FH F4 F F( F< F¤ F´ F< F´ F  Fä F¨ F F  F  F¤ Fà FH FX FÄ Fà F< F F	 F¬ FD F4 F¼ F  FT Fd F
+Ü F  FÌ F
+h F	ˆ FÄ FÌ Fì F, F¤ F¤ F  F  F  F  F8 Fü F F F Fl F| F\ F\ F˜ Fü F„ FÄ F F
+L F˜ F¨ F| FÄ F\ F¼ FŒ F$ F¼ F$ FŒ Fœ F¼ F	4 F¼ Fp F	P F¸ FH F	À Fh F	ˆ F¤ Fà F
+Ü F€ F4 F
+h F¤ F F	 Fp F8 F
+¤ Fð F
+0 F F F F	” F FT FT F< F  Fð F  F´ FÔ Fl F	\ F
+@ F˜ F	\ Fh Fà Fà F F< F, FX F´ F	 F	ø F€ F	ø F€ F	 F	 F  Fd F( F( F
+h FL F  Fd F
+Ü F´ F¤ F¤ F	 F FT F° FÌ F° F„ Fü F Fl Fl F FH F
+„ Fh F
+À Fˆ F˜ F
+L F
+L Fô F0 F˜ F˜ FÌ F` FŒ F	4 FD F` F` F€ FD F€ F	4 F Fô F FH F
+¤ FÄ F¤ F
+h F F4 F	ø F Fà F	 F F	ø FH F
+¤ F, F
+0 Fl F
+x F< F´ F
+è F¬ F
+è F¤ Fh Fà FX Fà F˜ F  F	\ F  F
+@ F Fà F  F´ F  Fˆ F  F, F, F	ø F¬ F	ø F Fì F  F  F	ø F¼ Fd F
+Ü F F F  F€ F	 FÔ FÔ Fð F	ø F¼ FD F( F¼ Fð F F
+¤ F| F Fè F FX Fð Fh Fô Fˆ Fä F
+À Fü Fü Fd F„ Fü Fà FÐ F
+„ Fð F´ F	¤ F FH F¬ F Fè FX Fð F
+0 FŒ F	P Ft F	ø F4 F´ F
+h F, F  FT FL F	ˆ F
+h FÐ F
+¤ F, F” FÐ F	” F¤ F FX FH F< F
+è F¼ Fœ FD F€ FÈ FÈ F˜ Fl Fô FP FL Fà Fp Fp F
+ F  F F, FÔ F¤ F
+h F< F
+h F< FL F, F4 FD F€ F
+Ü F  FT FT F
+Ü FÌ F	ø FT FT F	 Fd F	ˆ FL F” F, F„ F F F$ F
+ FØ F
+ FØ FÔ F¨ F
+L F F	Ü FÌ F( F	Ü F( F FH F
+„ Fð F	¤ F F8 Fx F
+ F	4 F¼ F8 F F
+0 F¸ F@ F  F' Fü F	ˆ FÄ F< FD FT Fx F F< F	À F„ Fü F, FÐ F< F
+x F  F< F< F¤ F4 FØ F¬ F¼ FD FÔ F0 F
+@ F F
+@ FŒ F FL FT FÌ F4 FÄ FL FL F´ FÄ F F F, FÔ F F F F( F
+Ü F4 F( F	ø FD F¬ F  Fì F¼ F
+Ü F	 F
+Ü FÄ FÔ F, F
+¤ F„ FŒ F Fœ F
+ F` F
+ FØ FP Fh F
+„ FD F¼ FD F¬ F
+ø F¬ F	4 Fp Fp F	4 F€ F
+ Fœ F FØ F
+ F
+ F
+¤ Fü F@ F	P F
+0 F
+Ü F F FÔ FÄ Fx F¬ F  FL FÄ Fx F„ Fü Fü Fà Fü F< F, F
+x F´ F
+x F	” F€ F¼ Fø F¼ F4 F Fl FØ F¸ FP FP F*@ F*@ F  F F
+è F F\ Fx F
+h FL F< F\ F, F FL FL F
+Ü F  FÌ Fè F
+Ü F4 Fè F	ø F	 F( F  F  Fè F	ø F, FL Fà F F FŒ F | F F
+ø F	4 F
+ø FP F
+ Fx FÐ F¼ F
+ø F F
+ø F€ F
+ø F€ F	4 F
+ø F€ Fè F$ FP Fp FP F$ F` Fà F„ F	P F` F¸ F	P F F F
+¤ F° F ì Fd Fp F
+h F¤ F	ˆ Fx F˜ FÄ F´ F
+h FX F	Ð FX F	\ Fô F0 FH F” F„ F, F< F, F F
+° F˜ F¸ FŒ F¡¶ Fal FD F
+è F F F FL F	ø F	ø FD F F, FŒ F F¸ FŒ F	P F F
+¤ F
+¤ F´ F Fà F	P F F	P Fô FŒ FŒ F Fl F FÔ F< FÌ FD F	ø Fœ F
+ø F¼ F FØ Fà Fü F
+ø F¼ FŒ FØ F€ F$ FP F$ F
+ FØ FŒ F¼ F
+ø FÈ F
+ø F F Fx FÐ F
+0 F
+0 Fœ F	P F¸ Fl Fà F, F FÌ F  F
+h F FÔ F F, F< FL F, Fü F8 Fà F¸ FŒ FŒ FÀ FX F< Fà F F8 Fü F F| F0 FŒ FH´ F0à F  F FÌ F FÔ F´ FD F F€ F
+¤ F, F F F F` FÈ F	P FX F´ F Fð F
+¤ F¸ Fä FÈ F¸ FØ Fœ F
+0 F| Fð F, FL FÌ Fè F¼ F
+ FP Fœ F¬ Fp F¼ FØ FÈ F
+ F¼ F
+ø Fœ F
+ Fœ F
+ø F¼ FØ Fœ FØ F` FØ F	¤ F FÀ FC$ F´ F, FÐ F	À FÐ Fà Fð Fl Fl F¨ F F¤ F F	ˆ Fx Fð F F, FT F4 F¸ FÈ Fä F0 Fô F  F Fœ F$ F Fô F F FÈ FØ F¸ F Fd Fd F¬ Fø F4 F4 Fp F4 F´ F\ FÔ F	P F@ F FØ F	P FØ F	P F Ft Fh F´ FÄ Fð Fl Fl F` F(4 Fœ Fœ Fl F¨ FX F< F	ˆ F	ø F¼ F$ Fœ FØ FD FD F
+ F€ Fœ Fœ FØ F¬ F
+ F$ FP Fp FØ Fœ F
+ F$ FÈ F` F
+ F	¤ F F
+„ F< F2\ Fh FX F„ F„ F
+¤ F
+¤ Fô F
+0 F
+0 F	ˆ F¤ F	ˆ F	ˆ F, F´ F
+h F¤ F	 F€ F0 F¸ Fä F	\ Fä F¨ FŒ Fœ F¬ FØ F  FP FÈ FÈ FŒ F
+@ FP F
+ FÌ F4 F
+è F
+ F¼ Fp F€ F, F\ FL Fœ F¸ F F” FH Fð F	À Ft F	P F F	P F FŒ Fl F| FŒ F F Fh F FØ F	ø F€ F¼ FÄ F	ˆ F  FH Fð Fh F, Fè F	4 Fœ FØ F
+ F
+ø FØ FP Fœ F
+ø FØ FØ Fœ F
+ Fœ F$ F$ Fü F8 F
+„ F
+¤ FÐ F„ F” FX F Fð FX FØ F` FØ FÄ FL F¤ F´ FL F< F¤ F¤ FD Fp FP F F  FP FŒ FP F F¬ F"ø F| F"ø Fl Fl Fô Fô F F
+@ F F€ FÌ F
+ F` F
+Ü FT F  F ´ FL F  Fô F
+0 F, Fˆ Fà F	À Fx F
+¤ F	P FÈ FÈ F F	P F F F| F	À FX F´ Fœ F\ FÌ F4 F	 FÄ FÔ F	ˆ F
+„ F FH Ft F F@ F F„ F F Fˆ F
+L F
+L FÄ F˜ F° F
+À F„ F F
+„ Fh F” F	¤ F	¤ F8 F
+À F¸ F0 Fx F/˜ F8 FÀ EüP Fh Fà F	Ü F  F Ft F
+À FÐ F, F	¤ F	4 F` F„ FH F< FT F FÜ F  Fì F&H F"À F  F˜ F FÔ FÄ Fð F, F
+è F4 F  FT F¬ F
+¤ F8 F	À FH Fh Fh Fà Fð F$¬ F F¸ FH F  F° F  FT F0 FÔ Fˆ F
+L Fˆ Fä F F„ F
+À F˜ FÔ F F  F8 F F8 Ft F
+0 F
+0 F, Fà F FÔ Fä F F	Ü Fd F\ F	l F¨ F F0 F F  F  Fð F, F F, Fü FÀ F( F„ F	l F¨ F	l F” F F° F´ Fà Fà F
+À Fü FÌ FT F
+À F” F
+„ Ft FÈ FÌ F¤ F Fh F€ Fp Fp Ft F%d F  F-X F€ F˜ F´ F F  FÐ F	” F¬ F
+è FÜ F F	$ F
+¤ FX FH F	À F
+¤ F´ F ´ FSè F‡N F$¬ Fô Fü F8 F	Ü Fd F( FÄ FÔ F
+L F
+L FÄ F0 Fì F8 F8 F F
+L FT F F„ F	Ü F° FH Fô Fô F, Fð F˜ F FÔ F Fd F	Ü Fˆ F| Fô F  F¨ F  F	Ü FT Fh Fð F F, F F
+„ F  F
+À F¸ F F	l FÀ F Fü Fà Fð F FH F Fd Fd F„ FÀ Fü Ft F$ Fp F	” F	” F
+x F	$ Fø F4 F° F1À F'( F+” FÌ FÄ FÔ Fà F
+x F¤ F, F F¬ F	$ F
+è F	$ F	À Fà F, F
+¤ F	À F” F´ F.Ô F% Fø F` Fd F	Ü Fd FT F„ Fä F@ F F0 F	l F FH F F	Ü F˜ F
+L F F F„ F„ Fì F Fœ F` F	À Fü FH F( Fü Fü F
+À Fd FÄ Fä Fä F  F F¸ F0 F0 Fœ FÈ FØ FX FÀ FÐ Fˆ Fä F8 F
+À F
+À Fh Fü FH FÐ FH F	Ü F F F  F  F	l Fà F” F” FÐ FH Fø F FÌ F	$ F  Fd F)\ F$ F0l F.¨ Fä Fð F FL Fp Fø F	$ FL F%Ô Fà F	” F
+x F| F¨ Fl Fœ Fô F| Fà F	À F	À F FX F	Ü F( F	Ü Fˆ F0 F Fd Fì Fü Fü F„ F  F F	l F0 F  Fü FH F	Ü FÔ F0 F¸ Fp Fl F Fœ Fü F  F„ FH Fü F F F
+L FÄ F„ FT F¨ F	l F| F€ F	4 F
+ FÀ Fð Fh F
+L F  F  F	Ü F FH FÐ FÀ F8 FÀ F( Fd Fd F F˜ F¸ FH F8 F
+„ Fh F8 FT F Fp F F4 Fø Fä F%Ô F)\ F+  F ˆ F< F, Fð F F¬ F
+è F< F FX FÐ FX Fô Fô Fl Fô FØ FØ FH FÐ F	À F Fà FH F	Ü F° F0 FÄ F( Fì F Fì FT FH FŒ Fô F@ F¸ Fä F  F  F( Fô FÔ F F  F
+0 F FØ F„ Fˆ Fä F Fd F„ FÔ F˜ FÔ Fh Fh F
+ø FÌ FP FŒ Fœ F
+ø FD F
+ FØ Ft F° FH F„ Fü Fd F F  Fd Fì FP FP FØ F` F
+ F
+ø F Fü Fì FÔ F F  Fä Fä Fü F` Fp FÔ F'˜ F'˜ F)\ F%Ô F, Fh F´ F F¬ F¬ Fð Fà F FX FÐ F
+0 F
+0 F@ Fl F FØ Fü F„ Fü F„ Fà F Fd Fd F0 FÄ F  F  F( F( FH FÐ F	l F  F@ F¨ F0 FT F F8 F	l F
+L F  F| F
+0 FÈ FŒ FH FÔ F@ F F  F
+À FÔ F FÔ Fà Fð F¬ F ` FŒ F` FŒ F¼ Fp FP Fœ Ft F
+À F F° F” Ft Fd Fd Fd FH F
+ FØ F¬ F` Fœ F
+ø F( F„ Fü FÔ F  F  F	\ F˜ Fü F¤ Fà F˜ F"L F"L F)\ F)\ FX FH F F
+° F FX Fà FX F F¼ F	$ Fl Fô F
+0 F8 FH F	À F¼ F° Fd F
+Ü F
+Ü F„ F
+À F„ F8 Ft F
+ø F€ F	4 F	4 FØ FP Fp F¬ F€ FP F	4 F| F¨ FÔ F„ F	Ü F  FŒ Fô F
+¤ F´ Fü F˜ F˜ F( F F„ F\ F  F F FH F
+ Fœ F¼ F¼ F ` F4 F
+ F
+ø Fè Fü FH F
+À F
+À Fd FÐ Fd FT F„ F„ F$ F€ FP FP Fœ FÌ Fü Ft F„ F F| F F¸ F F” FÀ F8 FÔ Fä F8` F)\ F,ä F FH F8 F Ft F  Fà FÐ FT FÌ Fœ F FØ FØ F8 F” FH F4 F FT F( F¼ F  F	Ü Fì Fü FÌ F	4 F	4 FD Fœ F
+ø F$ F	4 FÈ Fœ F` FD F F| F0 F Fü Fü F
+0 FØ Ft Ft F0 F„ F
+À FÔ Fx FÄ Fì F	Ü Ft F¼ FP Fœ F
+ FŒ F	¤ Fh F, Fà Fü F
+„ F
+À F„ F¸ Fä Fä F\ F| Fô F	l F FØ Fœ F
+ F F F	¤ F0 F
+L Fˆ F¨ Fˆ F	\ F	\ FŒ FŒ F FØ FD F ü F,ä F+  F$ô Fô F F FŒ FÈ FÈ F´ F
+x FØ Fp F	$ Fä F  F  F F
+¤ F F( F4 FD F4 F¼ Ft F„ Fü F\ Fx Fà Fð FÀ FH Fð Fh F, Fh Fx Fp Fè F¨ F¨ F¸ F( F
+À Ft Fô F Ft F” F¸ Fì FÐ F F˜ Fô F° F  F	Ü F¼ F
+ø FP F` F¼ F” F8 FH F” FH F Fd F„ F¨ F	l F¨ F< F
+L FÄ Fˆ FÔ FP Fœ FP Ft Fü FX F0 F F˜ F0 F F  F  FÈ F FÈ F
+@ FT Ft F$ F$ F˜ Fô F0 F F0 FŒ F
+@ F  FÔ F	$ F
+è F	$ F
+0 Fl Fl Fà FX F
+¤ F
+Ü F4 F	ø F	ø F$ FH FH F„ F FÔ F´ F	¤ FÐ F
+„ F” F	¤ F	¤ F´ FX F
+ø F¼ Fô F	l Fä F F¸ F0 Fô FŒ Fh Fð F0 F  FÐ Fˆ F˜ Fô F  Fd F  Fp F ` F
+ F$ F¼ F” FÀ F
+„ F” F FÀ F  F
+À F  F	l F  Fx F  F˜ F  FÔ F
+ FØ F	4 F, F	¤ FÐ Fô F
+L FÄ F	l F0 F˜ F	\ F¸ Fô F¨ FÔ F€ Fì F< F$ Fh FP F$ F0 F
+@ F  F  Fˆ F©à FT FØ F
+è F
+0 F@ Fô Fà FH F	À Fp FD F
+Ü F	 Fp F
+À Fd F	Ü Fô FÄ F
+„ F
+„ F	¤ F F, F, F, F
+„ FH FP F€ F¸ Fä Fô Fˆ FÄ F FÈ F FÐ F„ FT F€ F€ F Fp F	ø F
+Ü F¼ F	ø F8 F„ Fè F	P FØ FH F” Ft F
+0 F	P FØ F	\ F	\ F
+° Fì F8 F  F¨ F  FÈ F| F
+” FH FH F
+$ Fp Fp Fd F( F  F8 F€ Ft F	° FX Fè F
+$ FD F( F F@ F F¸ F„ F8 F
+” F F¼ Fè F° F F  F< F  F, F	ˆ FÔ F¼ F4 F€ F¸ FØ FŒ F¨ F| Fœ F
+ø FD FH F, F F, F, Fð F	¤ F	¤ F
+Ì Ft F	ì F F Ft F( FX FÈ FP Fè Ft F	° F FÈ F¼ F¼ F
+Ü F4 F€ F4 F4 F€ Fp F
+¤ FH Fô F¨ F$ F8 F F	À FØ FÈ F$ F	\ F	\ F F F  Fä F˜ F¨ FL Fä F8 Fü Ft Fè Fp FÈ F8 F€ F	 Fd F¼ Fà FX Fà F	@ FÈ FØ F° F„ F\ F\ F@ F´ FÐ F	° F	@ F` Fè F	ì FT F
+\ Fä F¨ F, Fà F
+h F4 F	ø F	ø FŒ FØ F F F	P FD F¼ F
+ø F8 F	¤ F	¤ Fð F, Fx Fh F	¤ F	 Fü Fd F
+Ì F F( F	° F
+” F¸ Fè F` Ft Fì FŒ F| FT F€ F€ F  F
+Ü Fd F€ F( Fd F¸ FØ Fà Fh FX F F$ F` FØ FŒ F` F¨ F¨ F F Fd F˜ F	\ F	\ F  F	\ F8 Ft FÀ Fœ Fè F| Fd FT F F( F€ F
+” Fà FÐ F FÈ FØ F„ Ft FÔ FÔ F@ Fh Fà Fü FÈ FØ Fè F( F Fl F
+\ Fä F
+h F¤ F¤ F€ FD Fœ FØ FØ F	P F	P FŒ F
+ø F
+ø FD FÀ F, F, Fð Fh F	¤ FX F	¤ F
+Ì F F
+Ì F FÜ F FX F F
+$ FÈ F	@ F F
+” Fp Fè FT F4 F€ FÌ F
+Ü Fd F	ø Fd F
+Ü F
+0 FØ Fà F Fà FØ F F FØ F FŒ F
+° Fì F” FH F„ Fd FX F	Ð Fä F˜ F Fh Fü F¼ FP Fp F
+Ì FD F€ F  Fd FŒ F| F¸ Fp F FÈ F F8 F° FT Fü FX F FH Fà F F
+” Fl F0 FÔ Fä Fˆ F	 Fp F¼ Eÿ  F, F FØ F	P Fä Fô FØ F	4 F
+ø F¼ F
+ F
+ FÈ Fœ F	4 Fœ FÌ F
+ø F	 F F¼ F F< Fü Ft F
+” F8 F„ FÐ F| F	@ Fœ Fø FÌ F€ F€ FD F FT Fp F  FT Fè F
+0 F Fð F° F	P F	P FŒ Fô F
+0 F¸ F
+° F„ Fd F( F
+° Fì F( F8 F  F	\ F F Fà Fœ F¬ F¬ F F8 F8 F° FÜ F` Fè F¬ Fè F F| Fd F F F F° F Fü Ft Fì FX F
+” F
+\ F< FL F  F˜ F
+Ü F4 F FÄ F	ˆ FØ FÈ F¨ F	P FØ F  F¬ F,„ F¼ F¼ F` Fp F	4 Fp FD F€ Fp F	 F
+Ì FD Fl Fð F F
+” FH F8 F	° Fd Fp FÈ F F FH F¸ F F  FT F	 Fà F, F¤ FŒ F¨ F Fà Fà F´ F, F, F€ F	 FÌ F	Ð F	Ð F
+° F
+° FX Fä FØ F FÜ FÀ F< F, F¨ FÔ F¨ F˜ F¬ FÈ F FØ FÈ FÈ F¸ F4 Ft FÀ F„ F8 F, Fœ F	@ F¬ Fà F FX FŒ F F¬ Ft F° FÔ Fä F˜ FÈ F FD F˜ F  FØ F	P Fô FØ FØ Fô F FD F
+ø FD Fœ Fp FD F¬ F	4 F	4 Fè Fø FD F F˜ F  FÐ F F¤ Ft Fì Fd Fœ F FØ F| F	À F F¸ F	 F
+Ü FD F
+h F
+h F
+h F	P Fl F´ Fh Fh Fð FX F¤ F¬ F	 F  FH FX F8 F
+° FH F	\ F
+@ F| F8 F F, F, F
+\ Fl F  F˜ F
+$ FÈ F¸ F
+$ FŒ Fœ F Fp F8 Ft F8 Fü F FŒ FÈ Fè F F FÐ F FØ F
+$ F	ì F( F0 F  Fä Fœ FØ F@ F FH F  F	 F
+Ü F F¤ FL F¸ F¸ Fô F0 F0 FØ F$ F$ FÀ FÀ FÀ F„ F	° Fü Fp Fô F„ F
+” FÐ F¤ FH FÐ FX Fì FÐ F
+” Fü FŒ Fô F° F
+Ü F¼ F\ Fð F, Fô F Fh F, F F˜ F Fð F€ F	ø F	ø FÀ Ft F
+° Ft F	Ð F F	\ Fä Fì F( Fð FÄ FÔ F  FÈ F  FŒ F¬ Fè F l F
+$ FP Fô Fè Fü Fü Ft F	° F
+” F| FŒ F¸ F8 Fü Ft FP FØ Eÿ F( FT F  F
+\ F  Fô F F@ F
+¤ Fà FD Fp Fd F
+h Fà F´ F
+L F¨ F0 F
+L F0 FŒ FÈ F
+ F Fü F F F	° FÈ F F F	° F	° F„ Ft F( F( Fà F( Ft Fì Fœ F` Fl F	ø F¬ F€ F¤ F, Fð F„ FÐ FH FH F F
+Ü F€ F	ø F¤ Fà F, F¨ FÔ Ft Fì Fì FÈ F  F0 FÜ F
+° F¼ F	 F	 F° Ft Fü F F` F¬ F` FP FH FÐ F( F` F FŒ F Ft F	° F8 FX FÐ F F F	@ Fô F F  Fä F
+Ì F	 FT Fô F'T F¬ F FÈ Fà FX F, FD F¬ F F F° F  Fì F F
+ F` F€ F	¤ F” FÀ Ft F8 F¤ FH FH F( Ft Ft FÐ F
+” F FØ F Fp F
+$ Fè Fœ F
+0 F¼ F¬ F¬ F´ FxÄ FL F F
+¤ Ft F„ F´ F4 F¼ F€ FÄ F  F  Fô F| Ft Ft F„ F  F¸ F F„ F	Ð F8 F( F° F@¨ Fü F	ì F FŒ F.T F‰ F4 F F FÀ FÈ F| FŒ FÀ Fì F
+” FÐ FÐ FX F F
+” F FŒ F| F˜ F  F
+Ì Eüà F F| FØ FÈ F	P FØ F´ Fð F¤ F€ F	ø FT F  F F	Ü FH FH FØ FP F F	¤ FÐ F
+„ F8 Fü Fà FÐ F	° Ft F8 F	° F
+” FX FÐ F¬ F Fœ Fp FŒ F	P F¸ F	ø FD FD F
+h F)P Fä FÐ F  Ft F8 FX F¼ F¬ F4 FÄ F< F< F F¸ Ft F( F	Ð F	\ F| F FX FX F( F( FT F9˜ F	ì Ft FP F	@ Fp F†f F¬ F F F FÈ F F Ft F  F F F
+” F8 Fh F F0 FØ Fè F´ F  F  F° FT Fl F | FŒ FØ Fl F´ F< F Fp F4 F F
+À Ft Ft F F
+À F F¼ FD F F	¤ F, FH F
+” Fü Fì F	° F( F( F„ Ft F	° Fü F¬ Fp F FØ Ft F( Fü Fà Fð FÀ F Fü Fü F Fè FÌ Ft FÌ Fp F	 F FT F	 FT F° Fd F° Eþ¨ F° F	@ F| F F¬ F| F
+è F¬ FD F F Fø FÈ F| F F FÈ F	° F8 F8 F	@ FØ F¼ F F	° Ft F8 F8 F` F4 F` F< F F	” FX F8 F
+@ FÈ FP F` Fp Fp FØ F¼ Fœ FÈ F$ F¼ F€ F` F  F	l F¸ Fü F F
+L Fˆ FÔ F¨ F< F˜ F FÐ F¬ Fp Fœ Fä F
+\ F	x F Fˆ Fä F” F„ Fì Fì Fü Ft FH EÿØ FÐ F, F” F
+„ FÐ F€ F
+Ü F€ F€ Fè F€ F	ø F F4 F¼ F F( F° F F	 F	ì F` Fø F` Fø F F` Fp Fœ F
+ F¬ F
+è F¸ Fä F FÈ FŒ FX F Fì FØ F` Fp F( Fh F8 Ft F F¬ F` FØ F„ EÿÀ F´ F„ FX F¸ F
+@ Fô F` F¬ F¼ F$ FÈ F€ F
+ø F
+ FP F FØ F¸ Fˆ F\ Fd F
+À F< F
+L Fô F< F0 F¨ F	° Ft F F	@ F` F	x F  F´ F  F˜ F  F8 F Ft Fü F¸ F¨ F
+L F	4 F¼ F¬ Fü F	¤ Fh F	 F	ø Fà Fx F¨ F( F F	 Fp F¼ F	 Eüà Fd FÄ Fˆ F
+\ FÈ F	@ Fô F¬ Fô Fà F FÐ F F FT Fô F¨ Fä FÈ F¸ F
+” F F	° Fp F;” F¼ F8 FÐ F  F	° F< F4 F` FØ F¤ F  F
+x FX F F| F
+@ Fô Fœ F€ F	4 FØ Fè Fp F
+ø F F
+ FP F` F0 F
+L Fˆ F	Ü F„ F
+L F
+L F¨ F  F0 F¨ F Ü Eþ0 FP FÈ F
+$ FÄ F´ F< F FÔ F˜ Fì F	Ð F
+° F
+° FL FŒ F„ F F	Ü FÈ F	T Ft F@ F, Fà F FÀ F FØ Fd F$ F¼ Eÿ¸ F¬ F¤ F€ F¸ FÈ F´ F F° F	ì F Fœ F
+x FÜ F	d F° F` FÜ FL FÀ F´ F¤ F¬ FX F„ F F	˜ FX F
+h Fð F° FÄ Fh F¤ F F( F
+x FD F` F
+è Ft F F FŒ F¨ FŒ F¬ F ` F” Fð Fà Fh F	¤ FÈ FØ F	4 F( Fì F F0 F\ FT F  FÐ F
+À F FH F` Fè Fô F| F	@ F° Ft Fd FD Ft F	ì F F8 F ˆ Fä F F€ Eþ8 Fð Fl F\ Fà F¼ F
+  F4 F¤ FÐ FØ F„ F	t F0 F¸ F	Ì F” FÐ FÜ Fø Fô FÄ F° F	d FÜ F4 FÐ F” F¤ FD F¤ Fø F ˆ F	  F FÀ F( FX FÜ FÈ F Fà FÄ FØ F´ F¬ F0 F$ F
+ FÄ Fü F€ F	¨ F F@ FŒ Eí F F F` Fô Fh FÀ FH F| Fp F	¼ F
+< F	° F¬ FP FP FŒ F
+Ä F FÜ F FP Fà FT Eþ F, F, F$ F F
+ø FØ FÔ F€ FÔ Ft Fè Fp F° F” F4 FÄ FØ F
+¨ F\ FÐ F
+d F¨ F
+  Fœ F8 F4 F
+  F Eöp Eþ€ F´ Fœ F| F< F¸ F¸ FÐ F	  FÌ F$ F	d F F° F	ì F
+x F	¨ FÐ F
+4 FD FÌ F¬ F	  Fð FP FÀ F	t FÈ FÐ Fø F FÄ F
+h F  Fx F( F	ˆ F¼ FÄ FH F$ FD F\ F
+x F
+x F@ F Ft F F` F° FÐ FX F” FÈ Fô F¨ F F
+Ä F	( F¬ FÈ Fx FT FP FÀ F	( F` F Fô F¨ Fô Fl F` F
+( F
+( F
+´ F
+´ FÐ F¨ F	$ Fœ Fü Fì FT F Eüˆ Eüˆ F
+  FX Ft F
+ì F¼ F„ Fø F4 F
+¬ FÐ F¤ F F¨ F\ F´ F F	Ì FP FŒ F Fð FÀ Fð FÜ F| F F° Fü F	  Fd F
+¼ Eò F F
+4 F¬ FT Fè Fd F4 Fø F	0 F	0 Eô Eøà F  F¤ F| F` FÀ F” F
+ F	ˆ F	ˆ F” F¸ F	ì F Ft FÄ F F
+ð F
+  FH F¬ F
+D F	¼ Fd Fà F
+Ì Ft F F  Fü F$ FØ Fˆ F F Fü F
+Ä F´ F EóØ F FÌ F  F¬ F| Fì Fð F
+À F( F° F Œ F
+À F	¬ Fô F  F( F h F ` FD Eé  FL F° FH Fø F	Ì F€ Fl F Fð FL F F
+ F8 F4 F	Ì FŒ F” F¸ F	Ì F F° F° FÄ F( F
+ F¤ F” F´ Fà F, F FÐ Fl F¸ F
+4 F¤ Fè F Ì EýP F° F
+ Fü FØ F	@ Fè F” EÿØ F„ F	˜ F„ F FP F	Ü F F< FÄ F
+ð F( F	Ü Fà Fà Fà Fà FØ F$ F0 F
+è F
+è F˜ F  F˜ FÜ FÀ F	( FÌ F Eý` Fd F	Ä Fˆ Fü FÈ F è F< Fð Fè FÈ F Fè F¸ Ft F Fd F4 F	H F
+ Ft F¨ F¨ F€ Fè F
+ FH F
+˜ F F€ FX F F	@ F„ F$ FØ F F	Ì Fœ Fü F
+˜ Fd F	Ì F4 Fä F  FH Fø F¬ F F F	Ì Fø F ˆ FX Fø F¬ F8 F FÌ F@ Fœ FÜ Fx FŒ F
+ Fô FH Fl FH FD F F” Fl F
+ð F	T F  FÐ F$ FŒ F¤ Eü FØ F F F
+Ì F¨ F
+ˆ F Ü F° F8 F	Ô FX Eü FÐ Fì F` FP F¸ Fà F  Fè F€ FH Fü F„ F è FÜ Eßp F F¬ F¸ F¸ F
+X Fˆ FP F
+œ Fà FÔ F h F
+ F F¼ F4 F F\ F  F
+˜ FŒ F” F, F” F´ Fp Fp F$ Fô F F¸ F¨ F	ˆ F” F4 Fœ Fä F  F$ Fä FL F  F F	Ì FÀ F	  Fø FD Eþè Fô F, F	  FH F Ì FÈ Fp F
+ F$ F	@ FH F'$ FG\ F F„ FÄ FÔ F FÄ F´ F F  F@ FP F	Ü F F Fp Fô F, Eýp F Fœ Fì F4 F4 F
+è FÐ Fü FP F	( F” FH F¸ F˜ Eþ F
+Ô Fü F„ Fl F \ F@ F	Ä F  Eÿ8 Fü FÌ EÿÀ F° F@ F F˜ FÄ FP F  F| Fô FL Ft F` Fü F	ˆ F\ F° F	Ì F F¨ Eü€ F	ˆ F” F, F¤ F
+à F| F
+à Eþ FX F€ Fð F¸ FD F8 F F< FŒ FÐ F
+¼ Fà F¬ Fœ Fè FØ FÄ F” FH F
+¼ Fä F¤ F¤ FÐ FH Fl F
+ð F, Fè FÄ F	 F< F@ FÈ F( F Fø F
+¬ F¼ FÔ F$ FX F F¨ F| F
+D F
+D F@ Fx F8 FØ FÀ F¼ F
+€ F  F  F	l F” F F F\ Fü FH F¬ F° F° F¼ F¤ F	  F´ F` F( FÜ F
+ F	Œ FÜ F< F( Fð FD FX Fø Fp FH FÀ F$ Fü F$ F¤ F	@ F¨ F¼ F	ˆ F¤ F	Ì F   F¤ Fl F FH F Fh FH F, F\ F< F
+˜ F¬ FL F¬ F, Fà FÐ F\ F FIØ F(Œ F” F\ FT FH F0 F¼ F   Fd F F
+h F( FH FÄ F€ F´ FŒ FP F` F Fü F  F„ F` F	˜ F	0 Fä FÐ F Eüè Eüè F l F| F¬ F F8 F
+€ F” Eù FH F F¤ Fü F F
+Ô Fx F„ EúÐ Fì F˜ F” F F
+ F˜ F
+ F` Fx F° F
+œ F( FØ FÄ Fœ Fè FÌ F4 F8 Ft F
+x F¬ FÄ F
+x F´ F	ì Fœ F° FÜ FD F
+4 Fl FÜ Ft F| Fô FØ Fì F F F8 Fü Fx FØ Fø Fl F¸ Fœ F  F F FT FÄ F
+¼ FÐ Fœ F\ F° F  Eþ¨ F
+˜ F4 F° F	˜ F	Ü F` F	Ü F\ FÜ F, Fà F Fh Fø F
+D Fô F€ F¸ Fè F0 Fh F
+  F| Fà F Fœ Fˆ F„ Fè F¤ F” F4 F4 F” F, FÜ Fœ F\ F„ F
+L F FÈ Fà FÜ Fð FL F h F
+ F, Fx FØ FL F ô F, Fô F  F FÔ F´ F8 F° F	ì FØ F	d F F´ FØ Fœ F	ì F	  Fè FD F F´ F	@ FÈ FÈ FL F
+à FX Fü FH FH Fì F¬ Fè Fè F	  F	ì F	ì Fô F Fô FH F Fœ Fü FH FŒ F¼ F( Fü F
+  Fø Fl FP FP F$ FÀ F F
+Ì F  FÈ FÐ FÀ F
+Ì F4 F4 FH F0 F F
+  F
+  F„ Fp F  Fð F< F	 Fà Fd Fh Fh F| Fì F¸ Fœ F< Fð Fx Fx Fü F  FP Fˆ FÔ Fœ Fˆ F
+À FD F° F
+ F Fx FØ FŒ F¨ Fä F
+x FŒ F  F	ì F F	d FÜ F Eÿp F
+x FT F¸ FX F Fè F¬ FP F
+à F	Ì F¸ F  F F( F
+ FÐ FH F8 Fh Fà FÄ F` F  FÜ FÀ F$ F€ Fà F$ FØ Ft Fä F¬ FŒ F¼ F
+¬ F
+  FÈ F F F F” F| F F ˜ Fô F@ FT F
+D F4 Fø F	˜ FÔ Fä F4 FÄ F„ Ft F	 F  F< Fœ F¸ F, F@ Fô Eþ¸ Fð FØ F	 EþØ F F\ Fä Ft F
+Ô F F¨ F\ FÔ Fp Fœ Fˆ F
+ F` F( F
+ F4 F( F` Fˆ F F Fø Fà F¤ FX F	  F€ FD Fè F	  Fô FD F€ F„ FÈ F0 F| F¤ Fð F| F0 FH F¤ Fð Fð F F  F FÈ F/Ì FP Fü Fœ F F¸ F
+¼ F, Eþ F
+à Fx F F° F Fp F” FD F Fl F@ F Eýp FÔ F F| FÜ Eø˜ Fœ Fx FP F` F| FL Eý° F„ F$ F FÈ FX F´ F¡ø F¨ F° F	L Fl F
+è FT Fì F  F  F< F\ F( F	8 F¨ F” Fˆ F` F„ Fø Fœ Fœ Fx Ft F< Fð FÐ F` F( F` Fà Fà FH Fô F, Fô Fx F, F ˆ FÔ F	  F¤ Fô F Fœ Fà FÈ F Fl F, F| FÐ F| Fx FH F FÈ F@ F´ FL F	  Fì FŒ Fô F Ì FX F@ F F´ F´ Fô Fü F¬ F	 F4 F° F| FÄ FØ FÈ F€ F
+ˆ F
+ˆ FÔ Fx F” Fä F  FL F¤ F F¤ Fø F„ F„ FØ F4 Ft Fh F Fx F, F” F	L Fø F	  Fh FŒ F	  F F F4 FÈ F( FÐ F, F4 Fˆ F\ F
+À Fˆ Ft F	Œ F` F
+ F˜ F F˜ FÀ F  FÐ F„ F” F\ F8 F„ Eû° F	¨ F	  FX F F	  F„ FÐ F	d F
+x FŒ FL F¸ F¸ Fì F0 F	@ Fd F	Ì Fð F´ Fü FÈ F` F F” FP FP F
+x Fð Fà F	¨ F| F´ F
+T F
+ FL F\ F\ F” Ft F
+h Fx F Fp Eù  FP FÔ F	¼ F” F FÄ Fì FÄ F´ FP Eü  F€ EþÈ Eô€ F EùX FÈ F| Fà FÌ F, Fp F F
+( Fd F	 FØ FŒ FT F
+L F( F F  F FØ F F¨ Fè FD Fœ F´ F< Eú` F< FŒ F F F	 FŒ F0 FŒ FÀ F$ Fü F F FÀ F
+˜ FH Fä F” F@ F( F„ FÐ Fø F\ F„ FH F° F  F	\ F8 F| Fœ Fˆ Fì F( FX FÌ F
+Ô Fè Fœ FD F F„ F, Fl FX F FD Fˆ F
+ð F Fä Fü F	 F¤ FX F| F´ Fà Fô Fð F F
+˜ F¬ F
+T Fh F F¬ F¬ F` F F Fø F	˜ F€ F F F FÀ FÀ F| FÈ FØ F0 F
+˜ Ft FÐ Fø F¬ FH FØ F F
+Œ F  F FL Fä F
+Œ F( FÜ FÀ F¸ F8 Fä F  Fì FŒ Fð F° FÔ EùH F´ FØ Ft F
+˜ F  Fà F´ F	0 Fœ F F	˜ FD FH Fä F	 F4 F0 F0 F F< FØ F3  F FÜ FX F” Fx F€ F˜ Fø F¸ Eý€ Fà F
+ F@ F@ F, F
+h F, F¸ F F
+  F° F	0 FÀ F  F
+D F  F¸ F¸ Fl F
+˜ FH FØ F  F0 Ft FH F$ F F ¼ F	˜ F	˜ F` F¨ F F\ F$ F0 F| F	@ F0 F` F¬ F¬ Ft F FÔ F` FH FÜ F
+ F$ F” FX E÷ F¸ F F( F< FÄ F F 8 F€ F
+T F FX FŒ F F  F0 FŒ FØ F F	@ F” F4 F FÔ Fœ F< Ft F	Ü F  F	Ü F
+ð F0 FØ Fœ Fð Fì F¤ Fà F@ F F` F¼ F¼ F„ F
+Ô F	8 F„ F
+Ô Fì Ft Fà F  F
+ð F< F Fø FD F
+  F
+D F	0 F
+D F F$ Fð FP Fð Fø F
+ F0 F| F  F< Fü Fü F  Fx F F„ FÐ Eù° Fô F\ FØ F\ F	@ Fô Fì FÀ F< F` F  Fä F	ˆ F¬ F$ FÜ F( FØ F° F„ FX Fœ F F( Fˆ F$ F„ FT F À F0 Fd Fð F
+T F FÐ F  F0 F0 FŒ F| F€ Fd F€ F  FÀ F 0 F F	Ü FÄ F¸ F
+ð F FŒ Ft Fœ F F4 Fà FÐ F( F
+L FT F F¨ FH F F Fˆ F´ F   Fx F, F¸ F F
+ð F F( F
+ð FØ F8 F	t Fœ F
+  Fä F	ˆ F
+˜ Fh F€ F	Ì F, Fì FÀ Eý F F
+¬ Fü F
+¬ F	˜ F„ F„ F  F
+ˆ F¬ Fô Eï˜ Fì Fü FÈ F F8 F8 F FH Fø FÔ Fø F
+Ð EúÈ Fd F
+ F€ FT Fì Fø F FL F¸ F¤ F¸ Fì F0 F  F	Ì F¤ F° F F
+à FP F< F F FX F F FP FŒ F	T F F
+ð F¸ Fl FÈ Fð Fè Fœ F¤ F F Fx FH Fx F„ FÐ Fh F
+Ô Fl F
+Ô F
+Ô F` F	8 Fl FD F@ Fô F< Eý( FŒ F F
+ˆ Fì F F
+  F\ Fä F  Fà Fì Fh F¤ F F, Eûh F° F
+ F„ F` F	˜ F„ Fø F¼ FØ FÄ F
+Ì F4 F F  Ft FŒ F´ FX F0 F¬ FÀ Fü F` F| FL F° F  F¸ F F¸ FÌ Eù¸ F5È FD F F< F@ FŒ F Fh Fä Fð F¸ F, FØ F° FŒ FÜ FŒ F´ Fx Fô Fô Fˆ Fl F¸ Fp F	˜ F Fü Fl F˜ F F¼ F FÐ F  Fè Fd F	 F	 F F¼ F¨ FØ F@ F¼ F  F4 F˜ F< F F´ F	T F( FP F( F\ F
+ˆ FP F F
+4 FH F F` F, Fô FÐ F< FP F	@ Eÿ0 Fd FŒ F F” F FH F
+D F| FØ F´ FD F	ˆ F0 F	@ Fô FÈ FD F¬ F€ F
+4 Fô FÌ FÜ Fh F, FØ F´ F¨ FT Fè F)Ø Fl FL Fì F F¸ F´ F| F¼ F	@ F´ Ft F, F F  FÈ F
+h F´ F´ F FL FŒ F ¼ Eý( F¸ Fœ F” FÀ FØ F4 F¨ Fè FD FX Fl FÀ F° Fd F
+( F0 FD FÀ F0 F
+ F¤ F F
+Ô FÜ Fl F¸ FÄ F	T F` F 0 Fè F$ F  Fœ F¨ Fø F, Fà F  F
+x F¼ Fh F¸ EùÐ F  FÈ F	t F
+  F	¼ F F
+Ì FT F FÐ FL Fx F F Ft F
+T F
+T F0 F ˆ FX FÀ F	  F” F FÔ F
+Œ F´ F$ FØ F, F@ Fü FH F( F
+Œ F8 F F
+à F F	@ FŒ Fì F F Fü F FL F` F	T FŒ FØ F  FØ F
+h F´ Fô F° Fè F
+  F
+ø Fà FÌ F¼ F
+p Fð F F  F FH F Fœ Fì Fˆ FX F  F¸ F
+ F
+L F
+L F	Ä F¸ F¸ Fà EÿP F  Fx F´ FØ FØ Fì F	t F FH Fp F Fè F F¤ Fl F$ F	Ì Fd Fœ F¸ FÜ FX F, FX F	0 F	0 Fd F FH F° Fø Fh FÐ FX Eÿø F	¨ F\ Fè FÀ F F à FÌ F( F< FP F¤ F	X F¼ F` FØ F˜ Fä Fì F” Eþ F, F
+˜ FØ F$ FÈ E÷ð Fœ Fà F( F¨ F
+  FÔ FT Fl F¨ F$ Ft FÔ Fl FH F	 F
+´ F€ FH F¨ F
+L F´ F  F¤ F„ F° F¤ Fˆ F FP FÜ F( F< Fl Fœ F
+L Fx F
+h Ft F F¸ FÈ F	¼ F	0 F Fü Fx FP F  Eú FL F	ì F  Fh FÐ FØ FÀ F¬ F\ FH F
+ˆ Fd F8 F$ Fp Fà F° F
+ˆ FH F\ Fp F  F´ F	@ Fø F$ F
+¼ F¸ FX F
+H Fl F	À Fø Fø F
+Ð F Fì Fx FÄ Fh FÜ Fø F0 F< F  FŒ FÔ Ft FÀ FP Ft F F  F	ì F¸ Fü F\ FÔ F ( F€H FDh F\ FD Fü F\ F
+( F  F4 F
+p F€ F° Fø F„ FT Fô F  F	  F	  FŒ FP F	 Fü F F F	8 Fü F	T FÄ Fx F	T F Fl FT Fô F
+ˆ F
+ˆ Fè FØ F` F´ F° F	ì F   F” Fd F$ F0 Fø F¬ FX Fð F
+ˆ Fd F@ Fd F€ F	t Fh FL FL FÀ F
+à F
+à Fx F Fô F” FÌ Fp F” F
+H Ft FÔ Fl F€ F, F\ FD F˜ FP Fl F F´ FL F° Eÿp F	ì F F  F  FŒ F$ F° F” F0 F F
+T Fl Fh F6È F?` FÀ FÐ F Fà F Fä FP Eü F° FT FT Fä F Fà F¼ F	  FÈ Eû  F	 FP Fà Fü F	8 F` F4 F	T F  F  F	T F 0 F Fà F” Fd Fè F< FØ F` F Fœ F´ F
+à F” F F8 Ft F FÈ Fh Fl F
+ˆ Fœ F¨ F, F
+Ì Fd Fp F ð F¬ FL F	Ì Fl Fð F F” F
+¼ F ˆ F F\ Fü F0 F” Fl F€ F Fè FQ F FÈ F€ F€ F| F FŒ FŒ F  F´ F8 Fø FH F Fh FØ Fô Fô F´ F° FØ FT FT F€ Fà F” F” F F„ FÌ F
+ F, F F0 FT F0 F F
+\ F„ F¼ F| F@ Fô FÐ FÌ F F” F, F, Fx F FÐ F
+  F4 F$ Fœ F¤ F¤ F
+D FŒ FÌ F
+ˆ Eýø Fô Eýø F” F¨ Fè FÔ FÀ F8 F  F$ F
+ Fì F° Fì FØ FŒ F¤ F
+Ì F€ F F	0 F F| F\ Fd F( F4 F F¨ F¨ F  Fl Fl FÄ F	x FT F
+H F€ Eý˜ F€ F€ F¼ Fœ F8 FÐ F  F, FØ F\ FÔ F6¤ F"< F
+˜ F| F€ F	Ì F€ Fh Fô F	¨ F¸ F	¨ F, Fà Fô F  Fô F	 Fd F	l F¤ F, FD Fh F` FD F
+\ FÈ FŒ Fœ Fð F F	ø F F˜ FÐ F
+h F< FÐ FH F€ Eø F8 F\ Eù° E÷ˆ F F< F Ü Fô F¨ F, F, F| FØ F˜ FŒ FØ F$ F  F8 FØ FÔ F° FÄ Fì F	@ F Fà F
+Ì F$ F	0 F¬ Fì F
+ˆ F< F	t FÀ F
+H F
+H FÌ F	4 Fè F° F< F
+Œ F F€ F< FÜ F¬ FÄ F	d F F	ì F5´ F¸ F” F¤ Fh FŒ F@ FÀ Fh F
+T F	@ F  Fì F F
+x FL F	d F8 F` Fà F
+¤ F
+\ F EñH FP Ft F	( Fp F  F` F| FÜ F˜ Eý  F´ FD FH Fx FØ FH F
+ð F FÄ FH Fà Fè F F$ F
+D F¬ Fp F
+ˆ F$ F
+  Fà Fø F
+Ì F¨ FÜ FL F8 F
+  F Fð FP F¤ F
+à FÈ F” Fl Fô F| F8 F8 FÀ F| F F” F F¨ F F
+D Eò( F
+ Fd F@ F	À F€ F FÄ FÌ FX F	À FP F( F( Fx F° Fè Fè F	¨ F€ F0 FL FP F„ F$ Fp F, F0 FŒ F” FÀ F8 F8 F( F´ FÄ Eÿp Fà F	 FÀ F¨ F  F Fˆ Ft F$ F
+Ä F
+¤ F	 Ft F0 F` F| FL F¤ F\ FT FŒ F F< Fx Fl FH F4 Fd F	¼ Fh F| F€ Fd F$ F¨ FH Fä F
+Ì F\ F F$ Fä F„ F  F F FP F	Ì F´ F¤ F	Ì F	@ FL F
+  F Fè Fh F¨ F	¼ FL FØ F  FX F FÜ F€ F´ Fø Eüð F€ Fh F F	À F
+Ð                                                                                                                                                                                                                                                                                                                                 
