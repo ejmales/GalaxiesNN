@@ -32,7 +32,6 @@ A small neural network written in NumPy, without ML libraries, with 1 hidden lay
 - Matplotlib
 - Pandas
 - Astropy
-- pathlib
 - Astroquery
 
 ## Limitations and ideas for future work
