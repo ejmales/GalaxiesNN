@@ -10,7 +10,7 @@ A small neural network written in NumPy, without ML libraries, with 1 hidden lay
       <em>Guessed elliptical, actual lenticular</em>
     </td>
     <td align="center">
-      <img src="images/Figure_7.png" width="400"><br>
+      <img src="images/Figure_7.png" width="400"><br> 
       <em>Guessed lenticular, actual spiral</em>
     </td>
     <td align="center">
